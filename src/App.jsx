@@ -1,15 +1,13 @@
 
 import './App.css'
-import Parent from './components/Parent'
-import Timer from './components/Timer'
+import Counter from './components/Counter'
 
 
 function App() {
 
   return (
     <main>
-      <Timer />
-      <Parent />
+      <Counter />
     </main>
   )
 }
